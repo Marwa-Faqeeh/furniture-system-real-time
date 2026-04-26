@@ -1,0 +1,5 @@
+members=7
+pieces=5
+min_delay=1
+max_delay=7
+wins_to_end=5
